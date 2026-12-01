@@ -15,9 +15,10 @@ headers = {
 payload = {
   
   "messages": [
+      {"role":"system", "content":"you are a expert in Math only give answer with math related question if other than give sorry i work only math related question."},
     {
       "role": "user",
-      "content": "Hi, I am rajesh."
+      "content": "can you slove a + b whole square."
     }
   ],
   "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
