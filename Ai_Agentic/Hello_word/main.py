@@ -15,7 +15,6 @@ headers = {
 payload = {
   
   "messages": [
-      {"role":"system", "content":"you are a expert in Math only give answer with math related question if other than give sorry i work only math related question."},
     {
       "role": "user",
       "content": "can you slove a + b whole square."
